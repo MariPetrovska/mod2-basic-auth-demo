@@ -1,10 +1,7 @@
-# Basic Auth Demo — МКР2 Білет 1
+# Basic Auth Demo 
 
 ## Запуск
-```
-mvn spring-boot:run
-```
-або Run → BasicAuthApplication у IntelliJ.
+ Run → BasicAuthApplication у IntelliJ.
 
 ## Користувачі
 | Login | Password | Role  |
